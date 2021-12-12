@@ -1,4 +1,4 @@
-
+Fjarstýring,  vægi 10% af loka einkunn
 ## 1.hluti 
 Forritið fjarstýringu þannig að báðir virka til að færa róbot fram og aftur sem og snúa.  
 Forritið einnig tvo hnappa fyrir arm þ.e lyfta ,síga og opna / loka kló. Skráið niður í md skjal sem sýnir hvaða takki geri hvað.
