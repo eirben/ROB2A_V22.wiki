@@ -1,4 +1,4 @@
-
+Sonar og lightsensor vægi 15% af loka einkunn
 ## Keyra án þess að rekast á.
 Sónar og lightsensor
 Forritið vélmennið þannig að hann geti keyrt  endalaust um svæði án þess að rekast á aðra hluti, notið sónar og light sensor.  Forritið einnig lightsensor þannig að vélmennið fari af stað þegar ljós í stofu eru kveikt og stoppi ef slökkt.
