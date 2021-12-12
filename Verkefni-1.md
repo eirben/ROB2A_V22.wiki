@@ -1,4 +1,4 @@
-#  Verkefni 2 
+#  Verkefni 1 
 Færslur og snúningar,  vægi 20% af loka einkunn
 
 ## 1.hluti suiside 20 stig af 100 
