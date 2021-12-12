@@ -1,4 +1,4 @@
-
+Fylgja línu,  vægi 15% af loka einkunn
 ## Linsensor linetracking
 Róbot á að fylgja línu sem er  sjá borð. Munið að setja neyðarofa á fjarstýringu og á vélmenni.
 Setjið upp línu-sensora, þeir eru 3, notið sample program- Line followe Triple Sensor line tracking til að koma ykkur af stað og UltraSonic  Range Modul. Lesið vel  og kynnið ykkur efni þessa síðu : http://cmra.rec.ri.cmu.edu/previews/robot_c_products/teaching_rc_cortex_v2/
