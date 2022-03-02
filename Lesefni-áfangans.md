@@ -1,0 +1,1 @@
+### [Rafhlöður og hleðsla](https://kb.vex.com/hc/en-us/articles/360035590152-Charging-the-V5-Battery)
