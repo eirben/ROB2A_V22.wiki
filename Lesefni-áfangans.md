@@ -2,3 +2,4 @@
 Nota Text
 ### [Rafhlöður og hleðsla](https://kb.vex.com/hc/en-us/articles/360035590152-Charging-the-V5-Battery)
 ### [Uppfærslur](https://kb.vex.com/hc/en-us/articles/360047646811-Get-Started-with-VEXcode-V5-Firmware)
+### [Hlaða fjarstýringu og tengja við controler](https://kb.vex.com/hc/en-us/articles/360047646811-Get-Started-with-VEXcode-V5-Firmware)
