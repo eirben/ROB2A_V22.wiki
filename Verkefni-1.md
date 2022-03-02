@@ -8,12 +8,11 @@ Gerið sauðakóða og flæðirit áður en þið forritið og skilið í Innu M
 neðan setjið gildi sem ekki breytast í t.d const int.  Hafið föll og breytur með lýsandi heiti og á ensku.
 Notið for-lúppu, while eða repeat. Gerið flæðiritið í http://draw.io  þegar búið farið í  
 File-export as - image. Skilið vido af vélmenni leysa allar þrautinar setjið á YouTube og eða geymið í ykkar repository og skilið slóð á videóið í Innu.
-
 ***
-2. Hluti 50 stig af 100
+2. Hluti 60 stig af 100
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
-Notið shaft-encoder, munið hér þurfið þið að kenna robot að snúa 90° þ.e búa til fall void turn(int deg){} og void drive(int dist){}
-Nýtið ykkur Sample program- Shaft encoder- Movement 	by rotation
+Nýtið ykkur Drivetarin.turnfor() og Drivetrain.drivefor() til að leysa þessa þraut
+Nýtið ykkur sömu dæmi og í 1.hluta.
 Gerið sauðakóða sem textaskjal með C kóðanum og flæðirit áður en þið forritið og skilið í Innu
 Gerið flæðiritið í [Draw.io](http://draw.io) þegar búið farið í  File-export as - image
 Skilið vido af vélmenni leysa allar þrautinar setjið á YouTube og eða geymið í ykkar repository og skilið slóð á videóið í Innu.
