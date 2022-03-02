@@ -12,7 +12,7 @@ ATH! vélmennið verður að vera innan við 20cm frá upphafsstað í loka stö
 ***
 2. Hluti 60 stig af 100
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
-Nýtið ykkur Drivetarin.turnfor() og Drivetrain.drivefor() til að leysa þessa þraut
+Nýtið ykkur Drivetrain.turnfor() og Drivetrain.drivefor() til að leysa þessa þraut
 Nýtið ykkur sömu dæmi og í 1.hluta.
 Gerið sauðakóða sem textaskjal með C kóðanum og flæðirit áður en þið forritið og skilið í Innu
 Gerið flæðiritið í [Draw.io](http://draw.io) þegar búið farið í  File-export as - image
