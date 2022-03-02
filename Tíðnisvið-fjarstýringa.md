@@ -7,3 +7,4 @@ Skoðum nánar tíðni mismunandi ljós sem við notum í fjarskipti:
 Allt fyrir ofan telst útvarpsbylgur
 * Infrared 300 GHz
 Á eftir rauðu ljósi kemur Infra-red
+![Tíðni ljóss](https://github.com/eirben/ROB2A_V22/blob/main/ljos.png)
