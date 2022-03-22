@@ -4,5 +4,5 @@ Nota Text
 ### [Uppfærslur](https://kb.vex.com/hc/en-us/articles/360047646811-Get-Started-with-VEXcode-V5-Firmware)
 ### [Hlaða fjarstýringu og tengja við controler](https://kb.vex.com/hc/en-us/articles/360047646811-Get-Started-with-VEXcode-V5-Firmware)
 ### [Byggja vélmenni "Clawboat"](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)
-### Tækniupplýsingar
+### [Tækniupplýsingar](https://kb.vex.com/hc/en-us/categories/360002333191-V5)
 Hér eru upplýsingar um mótora,skynjara og annan búnað V5
