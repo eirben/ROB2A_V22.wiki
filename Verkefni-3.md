@@ -7,8 +7,8 @@ Gerið flæðiritið í http://draw.io þegar búið farið í  File-export as -
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í Innu
 Skilið sauðakóða og flæðiriti https://www.draw.io/
 Skoðið vel: **File - Open Turtorial - Device Setup-Sensors**
-## Finna hlut, stærð hlutar og hraða hlutar 50 stig
+## Finna hlut, og lit hlutar 50 stig
 Vision sensor er málið hér kynnið ykkur þetta **File - Open Turtorials - Configuring A VisionSensor**
-og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Distance Sensing**
+og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Detecting Objects(Vision)**
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í repo
 Hér er kóðin gefin en þið breytið þannig að öll skilaboð eru á íslensku.
