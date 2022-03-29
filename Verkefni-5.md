@@ -1,6 +1,6 @@
 Lokaverkefni 35% af lokaeinkunn
 
-Hver hópur eða einstaklingur hannar sitt eigið lokaverkefni þ.e þraut sem vélmennið leysir, þrautin má vera staðbundin  þ.e vélmennið hreyfist ekki úr stað eða er innan borðsins sem er sér hannað fyrir vélmennin okkar.  Þið megið  breyta vélmenninu frá því sem nú er en þó þannig að ekki verði fleiri en 6 – 8 mótorar en sömu skynjarar þ.e vision, sonar, light, Bumper, Line
+Hver hópur eða einstaklingur hannar sitt eigið lokaverkefni þ.e þraut sem vélmennið leysir, þrautin má vera staðbundin  þ.e vélmennið hreyfist ekki úr stað eða er innan borðsins sem er sér hannað fyrir vélmennin okkar.  Þið megið  breyta vélmenninu frá því sem nú er en þó þannig að ekki verði fleiri en 6 – 8 mótorar en sömu skynjarar þ.e vision, sonar, light, bumper, Line
 
 ## Ferlið og námsmatsþættir:
 1. Hanna og teikna þrautina 5 stig
