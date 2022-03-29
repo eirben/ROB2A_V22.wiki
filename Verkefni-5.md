@@ -14,6 +14,6 @@ Hver hópur eða einstaklingur hannar sitt eigið lokaverkefni þ.e þraut sem v
 1. Video af vélmenni að leysa þraut. 5 stig
 1. Gera snyrtilegt wiki með öllum ofantöldum upplýsingum 20 stig.
 
-Skil: vefur og slóð í video.
+Skil: wiki og slóð sett í Innu.
 
 Gangi ykkur vel
