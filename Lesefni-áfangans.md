@@ -6,3 +6,4 @@ Nota Text
 ### [Byggja vélmenni "Clawboat"](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)
 ### [Tækniupplýsingar](https://kb.vex.com/hc/en-us/categories/360002333191-V5)
 Hér eru upplýsingar um mótora,skynjara og annan búnað V5
+### [Burðarþol og stangarkraftar](https://skyciv.com/docs/tutorials/truss-tutorials/tutorial-for-truss-method-of-joints/)
