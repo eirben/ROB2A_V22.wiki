@@ -20,6 +20,7 @@ Vægi þátta:
 1. Kóði 20stig
 1. Flæðirit og sauðakóði 10 stig
 1. Virkni (myndband) 20stig
+
 Vision sensor er málið hér kynnið ykkur þetta **File - Open Turtorials - Configuring A VisionSensor**
 og þetta **File - Open Turtorials - Tuning A Vision Sensor** . Nýtið ykkur svo þennan kóða **File - Open Examples - Sensing - Detecting Objects(Vision)**
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í repo
