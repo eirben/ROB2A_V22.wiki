@@ -1,5 +1,11 @@
 Fylgja línu,  vægi 15% af loka einkunn
 ## Linsensor linetracking
+
+Vægi þátta:
+1. Kóði 40 stig
+1. Flæðirit og sauðakóði 20 stig
+1. Virkni (myndband) 40 stig
+
 Róbot á að fylgja línu sem er sett á golfið.
 Setjið upp línu-sensora, þeir eru 3, notið sample program- Line followe Triple Sensor line tracking til að koma ykkur af stað og UltraSonic  Range Modul. Lesið vel  og kynnið ykkur efni í V5 **File - OpOpen Examples - en Turtorials - Device Setup Sensors**
 skoðið einnig þennan kóða í **File - Sensing - Line Tracking**.
